@@ -3,6 +3,9 @@
 
 
 
+
+
+
 A production-quality, enterprise-grade full-stack web application designed for traffic enforcement, automated camera violation logging, statutory e-challan generation, online citizen dispute/settlement, and executive analytics.
 
 Built strictly according to university DBMS curriculum requirements: **all business logic, audit enforcement, and transactional integrity reside in MySQL 8 Stored Procedures and Triggers**.
